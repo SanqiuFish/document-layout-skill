@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updated": "2026-12-05",
+  "templates": [
+    {
+      "id": "neepu-thesis",
+      "name": "东北电力大学研究生学位论文",
+      "kind": "university-thesis",
+      "scope": "硕士 / 博士学位论文",
+      "status": "bundled",
+      "priority": 100,
+      "dir": "neepu-thesis"
+    },
+    {
+      "id": "neepu-cumcm",
+      "name": "东北电力大学数学建模论文（LaTeX 校版）",
+      "kind": "competition",
+      "scope": "校内数学建模竞赛及采用学校建模论文格式的赛事",
+      "status": "bundled",
+      "priority": 200,
+      "dir": "neepu-cumcm"
+    },
+    {
+      "id": "cumcm-word",
+      "name": "全国大学生数学建模竞赛论文（Word 通用模板）",
+      "kind": "competition",
+      "scope": "CUMCM 及同格式竞赛；需要 Word 而非 LaTeX 时",
+      "status": "bundled",
+      "priority": 210,
+      "dir": "cumcm-word"
+    }
+  ]
+}

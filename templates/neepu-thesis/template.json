@@ -1,0 +1,32 @@
+{
+  "id": "neepu-thesis",
+  "name": "东北电力大学研究生学位论文",
+  "kind": "university-thesis",
+  "scope": "硕士 / 博士学位论文",
+  "status": "bundled",
+  "priority": 100,
+  "default_for": "用户未指定其他模板的中文学位论文与正式报告",
+  "sources": [
+    {
+      "role": "spec",
+      "root": "template",
+      "path": "东北电力大学研究生学位论文撰写规范.docx",
+      "note": "规范文件（由官方 .doc 原件清理文档属性后另存为 .docx）；排版条款集中在第 2、3 章与附录，引用标准版本见 parameters.json 的 source_conflicts"
+    },
+    {
+      "role": "parameters",
+      "root": "template",
+      "path": "parameters.json",
+      "note": "规范条款取值、组件默认参数与实施默认值三级分离"
+    }
+  ],
+  "defaults": {
+    "page": {"paper": "A4", "margin_mm": {"top": 25, "left": 25, "bottom": 20, "right": 20}},
+    "body": {"cn": "宋体", "en": "Times New Roman", "size_pt": 12, "line": "固定 20 磅", "indent_chars": 2},
+    "heading_pt": {"1": 18, "2": 15, "3": 14},
+    "table": {"style": "三线表", "top_bottom_pt": 1.5, "header_rule_pt": 0.5, "font_pt": 10.5}
+  },
+  "thesis_only": true,
+  "activation": "封面校徽、学位身份、签署声明、硕博字数、双面奇偶页眉、章另起页只在学位论文或本次明确要求时启用；普通报告按用途裁剪",
+  "notes": "notes.md"
+}

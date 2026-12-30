@@ -1,0 +1,40 @@
+{
+  "id": "neepu-cumcm",
+  "name": "东北电力大学数学建模论文（LaTeX 校版）",
+  "kind": "competition",
+  "scope": "校内数学建模竞赛及采用学校建模论文格式的赛事",
+  "status": "bundled",
+  "priority": 200,
+  "default_for": "数学建模竞赛且已确认沿用学校格式、要求电子 PDF 非图片式",
+  "sources": [
+    {
+      "role": "latex-template",
+      "root": "template",
+      "path": "main.tex",
+      "note": "校版数学建模论文 LaTeX 骨架，按学校建模论文 Word 版式整理"
+    },
+    {
+      "role": "latex-style",
+      "root": "template",
+      "path": "school-layout.sty",
+      "note": "版式与宏定义；改页边距、字号先改这里，不要在正文里逐段覆盖"
+    },
+    {
+      "role": "word-template",
+      "root": "skill",
+      "path": "templates/cumcm-word/国赛论文模板.docx",
+      "note": "供不写 LaTeX 时的 Word 起步骨架（页面边距与部分章节骨架和本 LaTeX 校版存在差异，详见 ../cumcm-word/notes.md）"
+    }
+  ],
+  "defaults": {
+    "page": {"paper": "A4", "margin_cm": {"top": 2.5, "bottom": 2.5, "left": 2.5, "right": 2.5}},
+    "body": {"cn": "宋体", "en": "Times New Roman", "size_pt": 12, "indent_chars": 2},
+    "abstract": "首面摘要，标页码 1，正文另页开始，无目录",
+    "table": {"style": "三线表", "caption": "表题在上"},
+    "figure": {"caption": "图题在下"},
+    "submit": "电子 PDF 需文字可提取；匿名；论文与支撑材料分开交付"
+  },
+  "thesis_only": false,
+  "activation": "当届官方规则优先于本模板；模板只提供版式，不提供页数、字数或评分口径",
+  "notes": "notes.md"
+}

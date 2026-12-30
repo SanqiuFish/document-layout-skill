@@ -1,0 +1,25 @@
+{
+  "id": "_school-blank",
+  "name": "新增学校模板骨架（复制后改名，不要直接使用）",
+  "kind": "university-thesis",
+  "scope": "填写具体学校 / 学院 / 学位类型",
+  "status": "scaffold",
+  "priority": 900,
+  "default_for": "",
+  "sources": [
+    {
+      "role": "spec",
+      "root": "template",
+      "path": "把规范文件放在本目录，并在这里写文件名.docx",
+      "note": "读不出来的条款写进 notes.md 的待确认"
+    }
+  ],
+  "defaults": {
+    "page": {"paper": "A4", "margin_mm": {"top": 0, "left": 0, "bottom": 0, "right": 0}},
+    "body": {"cn": "", "en": "Times New Roman", "size_pt": 0, "line": "", "indent_chars": 2},
+    "heading_pt": {"1": 0, "2": 0, "3": 0}
+  },
+  "thesis_only": true,
+  "activation": "只填写规范里能读到的值；读不到的写进 notes.md 待确认，不要用内置基准冒充",
+  "notes": "notes.md"
+}

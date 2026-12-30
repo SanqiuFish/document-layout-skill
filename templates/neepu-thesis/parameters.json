@@ -1,0 +1,463 @@
+{
+  "profile": "document-layout",
+  "schema_version": 2,
+  "updated_at": "2026-12-05",
+  "status": "以东北电力大学研究生学位论文规范为通用基准；本次明确要求和提交模板优先",
+  "priority": [
+    "本次明确指令",
+    "本次官方要求及模板",
+    "用户要求保留的原稿格式",
+    "指定基准规范的文字条款",
+    "不与规范冲突的内置组件默认做法",
+    "其余常规默认偏好"
+  ],
+  "sources": {
+    "baseline": {
+      "asset": "东北电力大学研究生学位论文撰写规范.docx",
+      "sha256": "B4E1552FE98E227079C0A14A6BFB9CF36C88CEA4472CB30243D7DC9A2E455003",
+      "size_bytes": 2567174,
+      "role": "内置基准规范文件（由官方 .doc 原件清理文档属性后另存为 .docx，路径：templates/neepu-thesis/东北电力大学研究生学位论文撰写规范.docx）"
+    }
+  },
+  "parameter_units": {
+    "page": "cm unless explicitly mm",
+    "style_size_spacing_indent": "pt",
+    "line": "single时1为单倍；exact/at_least时为pt；不得把single的1写成固定1磅行距"
+  },
+  "page": {
+    "paper": "A4",
+    "width_mm": 210,
+    "height_mm": 297,
+    "margins_cm": {
+      "top": 2.5,
+      "bottom": 2.0,
+      "left": 2.5,
+      "right": 2.0
+    },
+    "header_cm": 2.0,
+    "footer_cm": 1.5,
+    "columns": 1,
+    "source_clause": "基准规范§3.8的文字要求，而非说明书自身页面设置"
+  },
+  "styles": {
+    "Normal": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 0,
+      "after": 0,
+      "line": 20,
+      "line_rule": "exact",
+      "indent": 24,
+      "bold": false,
+      "align": "justify",
+      "indent_chars": 2
+    },
+    "Title": {
+      "cn": "黑体",
+      "en": "Times New Roman",
+      "size": 18,
+      "before": 24,
+      "after": 18,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "center"
+    },
+    "Heading 1": {
+      "cn": "黑体",
+      "en": "Times New Roman",
+      "size": 18,
+      "before": 24,
+      "after": 18,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "center"
+    },
+    "Heading 2": {
+      "cn": "黑体",
+      "en": "Times New Roman",
+      "size": 15,
+      "before": 12,
+      "after": 12,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "left"
+    },
+    "Heading 3": {
+      "cn": "黑体",
+      "en": "Times New Roman",
+      "size": 14,
+      "before": 6,
+      "after": 6,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "left"
+    },
+    "Heading 4": {
+      "cn": "黑体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 0,
+      "after": 10,
+      "line": 20,
+      "line_rule": "exact",
+      "indent": 0,
+      "bold": false,
+      "align": "left"
+    },
+    "论文无编号标题": {
+      "cn": "黑体",
+      "en": "Times New Roman",
+      "size": 18,
+      "before": 24,
+      "after": 18,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "center"
+    },
+    "论文英文摘要标题": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 18,
+      "before": 24,
+      "after": 18,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": true,
+      "align": "center"
+    },
+    "论文摘要正文": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 0,
+      "after": 0,
+      "line": 20,
+      "line_rule": "exact",
+      "indent": 24,
+      "bold": false,
+      "align": "justify",
+      "indent_chars": 2
+    },
+    "论文关键词": {
+      "cn": "黑体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 0,
+      "after": 0,
+      "line": 20,
+      "line_rule": "exact",
+      "indent": 0,
+      "bold": false,
+      "align": "left"
+    },
+    "论文英文关键词": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 0,
+      "after": 0,
+      "line": 20,
+      "line_rule": "exact",
+      "indent": 0,
+      "bold": true,
+      "align": "left"
+    },
+    "论文图题": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 10.5,
+      "before": 0,
+      "after": 6,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "center"
+    },
+    "论文表题": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 10.5,
+      "before": 6,
+      "after": 0,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "center"
+    },
+    "论文表内正文": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 10.5,
+      "before": 0,
+      "after": 0,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "center"
+    },
+    "论文表内长说明": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 10.5,
+      "before": 0,
+      "after": 0,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "left"
+    },
+    "论文表头": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 10.5,
+      "before": 0,
+      "after": 0,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "center"
+    },
+    "论文图表说明": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 10.5,
+      "before": 0,
+      "after": 6,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "left"
+    },
+    "论文参考文献": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 0,
+      "after": 0,
+      "line": 20,
+      "line_rule": "exact",
+      "indent": -20.976377952755904,
+      "bold": false,
+      "align": "left",
+      "left": 20.976377952755904
+    },
+    "论文公式": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 6,
+      "after": 6,
+      "line": 20,
+      "line_rule": "at_least",
+      "indent": 0,
+      "bold": false,
+      "align": "center",
+      "minimum_line": true
+    },
+    "论文图像段落": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 0,
+      "after": 0,
+      "line": 14,
+      "line_rule": "at_least",
+      "indent": 0,
+      "bold": false,
+      "align": "center",
+      "minimum_line": true
+    },
+    "Header": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 9,
+      "before": 0,
+      "after": 0,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "center"
+    },
+    "Footer": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 9,
+      "before": 0,
+      "after": 0,
+      "line": 1,
+      "line_rule": "single",
+      "indent": 0,
+      "bold": false,
+      "align": "center"
+    },
+    "TOC 1": {
+      "cn": "黑体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 0,
+      "after": 0,
+      "line": 20,
+      "line_rule": "exact",
+      "indent": 0,
+      "bold": false,
+      "align": "left"
+    },
+    "TOC 2": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 0,
+      "after": 0,
+      "line": 20,
+      "line_rule": "exact",
+      "indent": 0,
+      "bold": false,
+      "align": "left",
+      "left": 24
+    },
+    "TOC 3": {
+      "cn": "宋体",
+      "en": "Times New Roman",
+      "size": 12,
+      "before": 0,
+      "after": 0,
+      "line": 20,
+      "line_rule": "exact",
+      "indent": 0,
+      "bold": false,
+      "align": "left",
+      "left": 48
+    }
+  },
+  "options": {
+    "toc": "按用途启用；需要时列至三级、更新页码；普通短报告不自动添加",
+    "header": "普通报告按用途启用；学位论文按规范§3.4设置本次真实身份和章标题",
+    "chapter_new_page": false,
+    "figure_count_per_page": null,
+    "bilingual_caption": false,
+    "figure_table_numbering": "默认按章；短报告按用途可全文连续；本次规范优先",
+    "table_alignment": "表格居中；表号与表题置于表格上方、宜居中；横表头宜居中；纵表头（最左列项目名）宜左齐（多层级依次右缩一字）；同列数值宜按个位/小数点/正负号/范围号对齐（不改有效数字）；短符号/代码按需居中；多行文字说明宜左齐；单元格垂直居中",
+    "continuation_table": {
+      "label": "表{chapter}-{index}（续表）",
+      "placement": "续页右上角",
+      "repeat_header": true,
+      "source_clause": "基准规范§2.12"
+    }
+  },
+  "thesis_only": {
+    "activation": "仅对应学位论文或本次明确要求时启用，不能整套施加于普通报告",
+    "chapter_new_page": true,
+    "double_sided": true,
+    "header": {
+      "font_pt": 9,
+      "odd_page": "本章题序及标题",
+      "even_page": "本次真实学校及学位类别",
+      "exclude": [
+        "封面",
+        "内封"
+      ],
+      "rule": "粗细双线、粗在上；0.8mm措辞需结合实物渲染，不机械映射Word边框参数"
+    },
+    "front_matter_page_numbers": "Roman",
+    "body_page_numbers": "Arabic",
+    "master_bilingual_caption": false,
+    "doctor_bilingual_caption": true,
+    "cover_title": {
+      "cn": "黑体",
+      "en": "Times New Roman",
+      "size": 22,
+      "en_bold": true,
+      "source_clause": "§3.3，不能替代章标题18磅"
+    },
+    "signed_statements": "按本次提交要求提供；不得代填真实签名"
+  },
+  "table": {
+    "width_cm": null,
+    "width_policy": "按内容设置，不超当前版心",
+    "top_bottom_pt": 1.5,
+    "header_rule_pt": 0.5,
+    "ooxml_border_sz": {
+      "top_bottom": 12,
+      "header_rule": 4,
+      "unit": "eighth_pt"
+    },
+    "vertical_rules": false,
+    "body_rules": false,
+    "cell_horizontal": {
+      "caption": "center_above_table",
+      "column_header": "center",
+      "stub_column": "left_with_1char_indent_per_sublevel",
+      "numeric": "align_by_unit_decimal_sign_range",
+      "short_symbol": "center",
+      "multiline_text": "left",
+      "basis": "CY/T 170—2019 §7.2（默认推荐原则，不改有效数字）"
+    },
+    "cell_vertical": "center",
+    "header_bold": false,
+    "cell_padding_horizontal_pt": 5.4,
+    "cell_padding_vertical_pt": 0,
+    "line_spacing_multiple": 1.0,
+    "paragraph_before_after_pt": 0,
+    "font_pt": 10.5,
+    "dense_table_font_pt": 9,
+    "normative_details": {
+      "source_clause": "基准规范§2.12",
+      "space_to_body_lines": 1,
+      "spacing_implementation": "用等效段距实现上下与正文空一行；题注段前距不等于全部外部留白",
+      "caption_number_title_separator": "1个半角空格",
+      "caption_punctuation": "表名不使用标点、末尾不加标点",
+      "mention_before_table": true,
+      "whole_table_unit_placement": "表头右上角，圆括号内",
+      "missing_data": "－；不擅自替为0",
+      "repeated_content": "按需通栏；不用同上或〃",
+      "text_explanation": "起行空2个半角字符，转行顶格，句末不加标点",
+      "cited_table_source": "正文和表题按适用要求标注来源"
+    }
+  },
+  "source_notes": {
+    "normative": "page；中英文字体；正文与标题字号、行距和标题段距；图表题位置与五号字号；公式居中与右端编号；参考文献悬挂0.74cm",
+    "component_defaults": "正文首行2字及两端对齐；目录24/48pt缩进；三线表1.5/0.5pt边框、不强制加粗表头、默认单元格左右5.4pt/上下0pt；列对齐采用CY/T 170—2019 §7.2；参考文献12pt及20pt行距",
+    "implementation_defaults": "Title作为通用标题时借章标题；未明确规定的摘要标题段距、题注及说明段距、页脚字号、图像与公式最小行高、表内单倍行距和段前后0均为试排起点，不是规范硬性参数",
+    "heading_bold": "黑体按规范字体实现，中文不额外强制加粗；英文摘要标题与英文关键词按规范加粗"
+  },
+  "source_conflicts": [
+    {
+      "topic": "款项标题段后",
+      "clause_3_2": "0行",
+      "clause_3_8": "10磅",
+      "default_choice": "采用专门打印要求§3.8的10磅；本次明确指定优先"
+    },
+    {
+      "topic": "引用标准版本",
+      "observed": "前言GB/T7714-2015与§2.6/2.14的2005版并存，另含历史标准引用",
+      "handling": "不据此宣称现行版本或全面合规；严格任务再核验"
+    },
+    {
+      "topic": "说明书自身版式与条款",
+      "handling": "采用规范文字中的页面规格，不复制说明书自身节设置"
+    }
+  ],
+  "review_provenance": {
+    "specification": "已核对《东北电力大学研究生学位论文撰写规范》第1至3章及全部附录，排版条款与条件用途写入references/layout-notes.md",
+    "measured_vs_defaults": "保留规范文件SHA-256、条款定位、组件参数与实施默认值；不把实施默认值宣称为学校或国标硬性规定"
+  }
+}
